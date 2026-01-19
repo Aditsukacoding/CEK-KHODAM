@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cek Khodam</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background shapes -->
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+    
+    <!-- Container utama untuk memusatkan VERTIKAL dan HORIZONTAL -->
+    <div class="center-container">
+        <div class="card-wrapper">
+            <!-- Card utama - DI TENGAH TEPAT -->
+            <div class="card">
+                <h1><i class="fas fa-crystal-ball"></i> Cek Khodam</h1>
+                <p class="subtitle">Masukkan nama lengkap kamu untuk mengetahui khodam yang mendampingi hidupmu!</p>
+                
+                <div class="input-container">
+                    <i class="fas fa-user input-icon"></i>
+                    <input type="text" class="card-box" id="nameInput" placeholder="Ketik nama lengkap kamu...">
+                </div>
+                
+                <div class="buttons-container">
+                    <button onclick="cekKhodam()">
+                        <i class="fas fa-magic"></i> Cek Khodam
+                    </button>
+                    <button onclick="resetForm()" id="resetBtn">
+                        <i class="fas fa-redo"></i> Cek Lagi
+                    </button>
+                </div>
+                
+                <div id="loading" class="loading-spinner"></div>
+                
+                <div id="result">
+                    <h2 id="khodamName"></h2>
+                    <p class="khodam-desc" id="khodamDesc"></p>
+                </div>
+                
+                <div class="magic-effect" id="magicEffect"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <div class="footer">
+        <a href="#" target="_blank">
+            <i class="fas fa-code"></i> Aditszzcoding
+        </a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
